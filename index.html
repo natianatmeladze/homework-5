@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>form</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <form>
+      <label for="fullname">FullName</label>
+      <input
+        class="input"
+        type="text"
+        name="fullname"
+        id="fullname"
+        placeholder="John Doe"
+      />
+      <label for="email">Email</label>
+      <input
+        class="input"
+        type="email"
+        name="email"
+        id="email"
+        placeholder="test@gmail.com"
+      />
+      <label for="password">Password</label>
+      <input
+        type="password"
+        name="password"
+        id="password"
+        class="input"
+        placeholder="********"
+      />
+      <label for="number">Phone Number</label>
+      <input
+        type="number"
+        name="number"
+        id="number"
+        placeholder="+995-598-12-44-33"
+        class="input"
+      />
+      <label for="portfolio">Portfolio Website</label>
+      <input
+        type="url"
+        name="portfolioWebsite"
+        id="portfolio"
+        class="input"
+        placeholder="https://example.com"
+      />
+      <label for="dishes">Favorite Dishes</label>
+      <div class="dishes">
+        <input type="checkbox" name="dishes" id="sushi" value="sushi" />
+        <label for="sushi">Sushi</label>
+        <input type="checkbox" name="dishes" id="Khinkali" value="khinkali" />
+        <label for="Khinkali">Khinkali</label>
+        <input type="checkbox" name="dishes" id="stake" value="stake" />
+        <label for="stake">Stake</label>
+        <input type="checkbox" name="dishes" id="pizza" value="pizza" />
+        <label for="pizza">Pizza</label>
+      </div>
+      <label for="gender">Gender</label>
+      <div class="gender">
+        <input type="radio" name="gender" id="male" value="male" />
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="female" />
+        <label for="female">Female</label>
+        <input type="radio" name="gender" id="other" value="other" />
+        <label for="other">Other</label>
+      </div>
+      <label for="bd">Date Of Birth</label>
+      <input type="date" name="dateOfBirth" id="bd" class="input" />
+      <label for="profile">Profile Picture</label>
+      <input
+        type="file"
+        name="profilePic"
+        id="profile"
+        placeholder="Choose a file"
+        class="input"
+      />
+      <input class="submit" type="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDm_0q9q5WD1qFzJ_OmDVrMDcvD5lgBvOK_WH_e5U9LQ&s=10">
+    </form>
+  </body>
+</html>
